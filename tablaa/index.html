@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fútbol Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⚽ Fútbol Pro</h1>
+
+        <div class="equipo-form">
+            <input type="text" id="nombreEquipo" placeholder="Nombre del equipo">
+            <button id="agregarBtn">Agregar Equipo</button>
+        </div>
+
+        <div class="actions">
+            <button id="sorteoBtn">Sorteo de Partidos</button>
+        </div>
+
+        <div class="clasificacion-container">
+            <h2>Tabla de Clasificación</h2>
+            <table id="clasificacionTable">
+                <thead>
+                    <tr>
+                        <th>Pos.</th>
+                        <th>Equipo</th>
+                        <th>Puntos</th>
+                        <th>GF</th>
+                        <th>GC</th>
+                        <th>DG</th>
+                    </tr>
+                </thead>
+                <tbody id="clasificacionBody">
+                </tbody>
+            </table>
+        </div>
+
+        <div id="partidosModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>Partidos de la Ronda</h2>
+                <div id="partidosList"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
